@@ -117,7 +117,7 @@ compose.desktop {
                 TargetFormat.Pkg,
             )
             packageName = "Toolkit"
-            packageVersion = "1.0.0"
+            packageVersion = project.version.toString()
             description = "Explore the Toolkit libraries for Kotlin Multiplatform"
             licenseFile.set(rootProject.file("LICENSE"))
             macOS {
@@ -130,6 +130,7 @@ compose.desktop {
             }
             linux {
                 iconFile.set(project.file("src/jvmMain/resources/app_icon.png"))
+                packageName = "toolkit-sample"
                 debMaintainer = "yasanglass@gmail.com"
                 appCategory = "Development"
                 rpmLicenseType = "Apache-2.0"
