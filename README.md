@@ -7,7 +7,7 @@
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/github/license/yasan-org/toolkit.svg"/></a>
   <a href="https://codecov.io/gh/yasan-org/toolkit"><img alt="Codecov" src="https://codecov.io/gh/yasan-org/toolkit/graph/badge.svg"/></a>
   <a href="https://context7.com/yasan-org/toolkit/llms.txt"><img alt="Context7" src="https://img.shields.io/badge/context7-llms.txt-blue"/></a>
-  <a href="https://deepwiki.com/yasan-org/toolkit"><img alt="DeepWiki" src="https://deepwiki.com/badge.svg"/></a>
+  <a href="https://deepwiki.com/yasan-org/toolkit"><img alt="DeepWiki" src="https://img.shields.io/badge/deepwiki-blue"/></a>
   <a href="https://yasan-org.github.io/toolkit/"><img alt="Documentation" src="https://img.shields.io/badge/documentation-blue"/></a>
 </p>
 
