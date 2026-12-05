@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://central.sonatype.com/artifact/glass.yasan.toolkit/core"><img alt="version" src="https://img.shields.io/maven-central/v/glass.yasan.toolkit/core?label=version"/></a>
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/github/license/yasan-org/toolkit.svg"/></a>
+  <a href="https://kotlinlang.org"><img alt="Kotlin" src="https://img.shields.io/badge/dynamic/toml?url=https://raw.githubusercontent.com/yasan-org/toolkit/main/gradle/libs.versions.toml&amp;query=$.versions.jetbrains-kotlin&amp;label=Kotlin&amp;color=purple"/></a>
   <a href="https://codecov.io/gh/yasan-org/toolkit"><img alt="Codecov" src="https://codecov.io/gh/yasan-org/toolkit/graph/badge.svg"/></a>
   <a href="https://context7.com/yasan-org/toolkit/llms.txt"><img alt="Context7" src="https://img.shields.io/badge/context7-llms.txt-blue"/></a>
   <a href="https://deepwiki.com/yasan-org/toolkit"><img alt="DeepWiki" src="https://img.shields.io/badge/deepwiki-blue"/></a>
