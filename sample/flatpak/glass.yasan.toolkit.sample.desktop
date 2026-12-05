@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Toolkit
+Comment=Explore the Toolkit libraries
+Exec=toolkit-sample
+Icon=glass.yasan.toolkit.sample
+Terminal=false
+Categories=Development;

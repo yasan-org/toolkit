@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>glass.yasan.toolkit.sample</id>
+  <name>Toolkit</name>
+  <summary>Explore the Toolkit libraries</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>Apache-2.0</project_license>
+  <developer id="glass.yasan">
+    <name>Yasan Glass</name>
+  </developer>
+  <description>
+    <p>Toolkit is a set of libraries for Kotlin Multiplatform. This sample app shows what they offer, so you can try them before using the libraries.</p>
+  </description>
+  <launchable type="desktop-id">glass.yasan.toolkit.sample.desktop</launchable>
+  <url type="homepage">https://github.com/yasan-org/toolkit</url>
+  <url type="bugtracker">https://github.com/yasan-org/toolkit/issues</url>
+  <url type="vcs-browser">https://github.com/yasan-org/toolkit</url>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="@VERSION@" date="@DATE@"/>
+  </releases>
+</component>
