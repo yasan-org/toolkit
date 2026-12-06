@@ -15,6 +15,8 @@ plugins {
     alias(libs.plugins.iurysouza.modulegraph)
 }
 
+val kepkoDetektRules = libs.glass.yasan.kepko.detekt.rules
+
 dependencies {
     dokka(project(":compose"))
     dokka(project(":core"))
@@ -25,6 +27,7 @@ dependencies {
     }
 
     detektPlugins(project(":detekt-rules"))
+    detektPlugins(kepkoDetektRules)
 }
 
 dokka {
@@ -66,10 +69,7 @@ fun Project.configureDetekt() {
     }
     detekt {
         buildUponDefaultConfig = true
-        config.setFrom(
-            "$rootDir/config/detekt/detekt.yml",
-            "$rootDir/config/detekt/detekt-kepko.yml",
-        )
+        config.setFrom("$rootDir/config/detekt/detekt.yml")
         source.from(
             "src/androidMain/kotlin",
             "src/androidTest/kotlin",
@@ -87,6 +87,7 @@ fun Project.configureDetekt() {
     // After editing a rule, run `./gradlew --stop`: the daemon keeps the old rule set loaded.
     dependencies {
         "detektPlugins"(project(":detekt-rules"))
+        "detektPlugins"(kepkoDetektRules)
     }
 }
 
