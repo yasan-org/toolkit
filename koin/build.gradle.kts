@@ -60,7 +60,7 @@ kotlin {
                 implementation(libs.koin.core)
             }
         }
-        val nonAndroidMain by creating {
+        val nonAndroidMain = create("nonAndroidMain") {
             dependsOn(commonMain.get())
         }
         jvmMain {
