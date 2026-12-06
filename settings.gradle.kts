@@ -25,6 +25,7 @@ dependencyResolutionManagement {
 rootProject.name = "toolkit"
 include(":compose")
 include(":core")
+include(":detekt-rules")
 include(":koin")
 if (gradle.parent == null) {
     include(":sample")

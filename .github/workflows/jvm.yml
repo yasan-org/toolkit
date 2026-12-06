@@ -30,10 +30,10 @@ jobs:
         uses: gradle/actions/setup-gradle@v6
 
       - name: Assemble
-        run: ./gradlew jvmJar
+        run: ./gradlew jvmJar :detekt-rules:jar
 
       - name: Test
-        run: ./gradlew jvmTest
+        run: ./gradlew jvmTest :detekt-rules:test
 
       - name: Generate Coverage Report
         if: ${{ !cancelled() && !contains(github.event.pull_request.labels.*.name, 'dependencies') }}
@@ -53,7 +53,7 @@ jobs:
         with:
           token: ${{ secrets.CODECOV_TOKEN }}
           report_type: test_results
-          files: "**/build/test-results/jvmTest/TEST-*.xml"
+          files: "**/build/test-results/jvmTest/TEST-*.xml,**/build/test-results/test/TEST-*.xml"
 
       - name: Upload Artifacts
         uses: actions/upload-artifact@v7
@@ -61,4 +61,5 @@ jobs:
           name: artifacts
           path: |
             **/build/libs/*-jvm.jar
+            detekt-rules/build/libs/*.jar
           retention-days: 30

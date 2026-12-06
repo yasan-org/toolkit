@@ -39,3 +39,11 @@ implementation("glass.yasan.toolkit:about:<version>")
 ```kotlin
 implementation("glass.yasan.toolkit:koin:<version>")
 ```
+
+### Detekt
+
+##### [Detekt Rules](https://github.com/yasan-org/toolkit/tree/main/detekt-rules)
+
+```kotlin
+detektPlugins("glass.yasan.toolkit:detekt-rules:<version>")
+```

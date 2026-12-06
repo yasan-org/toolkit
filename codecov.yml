@@ -16,6 +16,10 @@ component_management:
       name: ":core"
       paths:
         - "core/src/**"
+    - component_id: detekt-rules
+      name: ":detekt-rules"
+      paths:
+        - "detekt-rules/src/**"
     - component_id: koin
       name: ":koin"
       paths:
