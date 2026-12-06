@@ -1,5 +1,6 @@
 import dev.detekt.gradle.Detekt
 import org.gradle.plugins.signing.Sign
+import org.jetbrains.kotlin.gradle.tasks.KotlinCompilationTask
 
 plugins {
     alias(libs.plugins.jetbrains.kotlin.compose) apply false
@@ -145,11 +146,18 @@ fun Project.configureKover() {
     apply(plugin = "org.jetbrains.kotlinx.kover")
 }
 
+fun Project.configureKotlinWarnings() {
+    tasks.withType<KotlinCompilationTask<*>>().configureEach {
+        compilerOptions.allWarningsAsErrors.set(true)
+    }
+}
+
 subprojects {
     val isSample = path.contains("sample")
 
     configureDetekt()
     configureKover()
+    configureKotlinWarnings()
 
     if (isSample.not()) {
         apply(plugin = "org.jetbrains.dokka")
