@@ -7,13 +7,12 @@ androidx-browser = "1.10.0"
 androidx-lifecycle = "2.11.0"
 androidx-navigation = "2.10.0"
 detekt = "2.0.0-alpha.6"
-glass-yasan-kepko = "1.8.3"
-glass-yasan-kepko-detekt-rules = "1.8.7"
+glass-yasan-kepko = "1.8.7"
 iurysouza-modulegraph = "0.15.0"
-jetbrains-compose = "1.12.2"
-jetbrains-compose-material3 = "1.9.0"
+jetbrains-compose = "1.13.0"
+jetbrains-compose-material3 = "1.13.0"
 jetbrains-dokka = "2.3.0"
-jetbrains-kotlin = "2.4.21"
+jetbrains-kotlin = "2.5.0"
 jetbrains-kotlinx-kover = "0.9.11"
 jetbrains-kotlinx-coroutines = "1.11.0"
 jetbrains-kotlinx-serialization = "1.13.0"
@@ -38,7 +37,7 @@ androidx-navigation-compose = { module = "org.jetbrains.androidx.navigation:navi
 glass-yasan-kepko-persistence = { module = "glass.yasan.kepko:persistence", version.ref = "glass-yasan-kepko" }
 glass-yasan-kepko-foundation = { module = "glass.yasan.kepko:foundation", version.ref = "glass-yasan-kepko" }
 glass-yasan-kepko-component = { module = "glass.yasan.kepko:component", version.ref = "glass-yasan-kepko" }
-glass-yasan-kepko-detekt-rules = { module = "glass.yasan.kepko:detekt-rules", version.ref = "glass-yasan-kepko-detekt-rules" }
+glass-yasan-kepko-detekt-rules = { module = "glass.yasan.kepko:detekt-rules", version.ref = "glass-yasan-kepko" }
 jetbrains-compose-components-resources = { module = "org.jetbrains.compose.components:components-resources", version.ref = "jetbrains-compose" }
 jetbrains-compose-foundation = { module = "org.jetbrains.compose.foundation:foundation", version.ref = "jetbrains-compose" }
 jetbrains-compose-material3 = { module = "org.jetbrains.compose.material3:material3", version.ref = "jetbrains-compose-material3" }
