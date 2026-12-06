@@ -3,6 +3,7 @@ package glass.yasan.toolkit.core.url
 import glass.yasan.toolkit.core.annotation.InternalToolkitApi
 import glass.yasan.toolkit.core.app.ToolkitApp
 import glass.yasan.toolkit.core.coroutines.DispatcherProvider
+import glass.yasan.toolkit.core.coroutines.rethrowCancellation
 import glass.yasan.toolkit.core.tracking.withUtmSourceParameter
 import glass.yasan.toolkit.core.url.UrlLaunchResult.Failure.Error
 import glass.yasan.toolkit.core.url.UrlLaunchResult.Failure.InvalidUrl
@@ -41,6 +42,7 @@ public actual class UrlLauncherImpl(
     } catch (_: IllegalArgumentException) {
         InvalidUrl
     } catch (e: Exception) {
+        e.rethrowCancellation()
         Error(e)
     }
 }

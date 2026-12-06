@@ -7,6 +7,7 @@ import android.net.Uri
 import androidx.browser.customtabs.CustomTabsIntent
 import glass.yasan.toolkit.core.annotation.InternalToolkitApi
 import glass.yasan.toolkit.core.app.ToolkitApp
+import glass.yasan.toolkit.core.coroutines.rethrowCancellation
 import glass.yasan.toolkit.core.tracking.withUtmSourceParameter
 import glass.yasan.toolkit.core.url.UrlLaunchResult.Failure.Error
 import glass.yasan.toolkit.core.url.UrlLaunchResult.Failure.InvalidUrl
@@ -32,7 +33,8 @@ public actual class UrlLauncherImpl(
             }
             customTabsIntent.launchUrl(context, uri)
             Success
-        } catch (_: Exception) {
+        } catch (e: Exception) {
+            e.rethrowCancellation()
             val intent = Intent(Intent.ACTION_VIEW, uri).apply {
                 addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
             }
@@ -42,10 +44,12 @@ public actual class UrlLauncherImpl(
             } catch (_: ActivityNotFoundException) {
                 Unsupported
             } catch (e: Exception) {
+                e.rethrowCancellation()
                 Error(e)
             }
         }
     } catch (e: Exception) {
+        e.rethrowCancellation()
         Error(e)
     }
 }
