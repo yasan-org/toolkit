@@ -2,7 +2,7 @@ import org.jetbrains.compose.desktop.application.dsl.TargetFormat
 import org.jetbrains.kotlin.gradle.ExperimentalKotlinGradlePluginApi
 import org.jetbrains.kotlin.gradle.ExperimentalWasmDsl
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
-import org.jetbrains.kotlin.gradle.tasks.KotlinNativeCompile
+import org.jetbrains.kotlin.gradle.tasks.KotlinCompilationTask
 
 plugins {
     alias(libs.plugins.jetbrains.kotlin.multiplatform)
@@ -104,16 +104,12 @@ kotlin {
     }
 }
 
-// The metadata compilations of the shared native source sets load the common metadata klibs of
-// every dependency, and unrelated libraries reuse the same klib name (Compose `foundation` and Kepko
-// `foundation`, for one). The compiler reports that as a "KLIB loader" warning that no source change
-// or compiler flag can silence, so these tasks cannot treat warnings as errors. The same sources are
-// still compiled with warnings as errors by each iOS target.
-tasks.withType<KotlinNativeCompile>()
-    .matching { it.name.endsWith("KotlinMetadata") }
-    .configureEach {
-        compilerOptions.allWarningsAsErrors.set(false)
-    }
+// Unrelated libraries reuse the same klib name (Compose `foundation` and Kepko `foundation`, for one), and
+// the KLIB loader warns about each pair when it compiles iosMain metadata. No source or dependency version
+// here can fix that, so this diagnostic alone stays a warning.
+tasks.withType<KotlinCompilationTask<*>>().named { it == "compileIosMainKotlinMetadata" }.configureEach {
+    compilerOptions.freeCompilerArgs.add("-Xwarning-level=KLIB_LOADING_WARNING:warning")
+}
 
 compose.desktop {
     application {
