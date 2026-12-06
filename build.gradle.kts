@@ -4,6 +4,7 @@ import org.gradle.plugins.signing.Sign
 plugins {
     alias(libs.plugins.jetbrains.kotlin.compose) apply false
     alias(libs.plugins.jetbrains.kotlin.multiplatform) apply false
+    alias(libs.plugins.jetbrains.kotlin.jvm) apply false
     alias(libs.plugins.android.application) apply false
     alias(libs.plugins.android.kmp.library) apply false
     alias(libs.plugins.jetbrains.compose) apply false
@@ -22,6 +23,8 @@ dependencies {
     subprojects.forEach { subproject ->
         kover(subproject)
     }
+
+    detektPlugins(project(":detekt-rules"))
 }
 
 dokka {
@@ -76,8 +79,14 @@ fun Project.configureDetekt() {
             "src/iosTest/kotlin",
             "src/jvmAndroidMain/kotlin",
             "src/jvmMain/kotlin",
-            "src/jvmTest/kotlin"
+            "src/jvmTest/kotlin",
+            "src/main/kotlin",
+            "src/test/kotlin",
         )
+    }
+    // After editing a rule, run `./gradlew --stop`: the daemon keeps the old rule set loaded.
+    dependencies {
+        "detektPlugins"(project(":detekt-rules"))
     }
 }
 
