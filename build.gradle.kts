@@ -59,7 +59,7 @@ allprojects {
 fun Project.configureDetekt() {
     apply(plugin = "dev.detekt")
     tasks.withType<Detekt>().configureEach {
-        jvmTarget = "11"
+        jvmTarget = libs.versions.jvm.target.library.get()
     }
     detekt {
         buildUponDefaultConfig = true
