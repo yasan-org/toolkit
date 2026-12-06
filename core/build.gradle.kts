@@ -63,7 +63,7 @@ kotlin {
                 implementation(libs.jetbrains.kotlin.test)
             }
         }
-        val nonWebMain by creating {
+        val nonWebMain = create("nonWebMain") {
             dependsOn(commonMain.get())
         }
         jvmMain {

@@ -75,7 +75,7 @@ kotlin {
                 implementation(libs.koin.compose)
             }
         }
-        val nonWebMain by creating {
+        val nonWebMain = create("nonWebMain") {
             dependsOn(commonMain.get())
         }
         jvmMain {
