@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 echo "Running detekt check..."
-OUTPUT="/tmp/detekt-$(date +%s)"
+OUTPUT="$(mktemp)"
 ./gradlew detekt > "$OUTPUT"
 EXIT_CODE=$?
 if [ "$EXIT_CODE" -ne 0 ]; then
