@@ -107,6 +107,10 @@ compose.desktop {
     application {
         mainClass = "glass.yasan.toolkit.sample.MainKt"
 
+        buildTypes.release.proguard {
+            configurationFiles.from(project.file("proguard-desktop.pro"))
+        }
+
         nativeDistributions {
             targetFormats(
                 TargetFormat.Dmg,
