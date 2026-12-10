@@ -24,9 +24,12 @@ import org.koin.compose.koinInject
 import org.koin.compose.viewmodel.koinViewModel
 
 @Composable
-fun SampleApp(
-    navController: NavHostController = rememberNavController(),
-) {
+fun SampleApp() {
+    SampleApp(navController = rememberNavController())
+}
+
+@Composable
+internal fun SampleApp(navController: NavHostController) {
     val viewModel: SampleViewModel = koinViewModel()
     val viewState: State by viewModel.viewState.collectAsState()
     val sendViewEvent: (Event) -> Unit = rememberSendViewEvent(viewModel)
