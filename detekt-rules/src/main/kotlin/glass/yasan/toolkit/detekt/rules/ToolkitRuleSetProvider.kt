@@ -12,6 +12,7 @@ public class ToolkitRuleSetProvider : RuleSetProvider {
     override fun instance(): RuleSet = RuleSet(
         id = ruleSetId,
         rules = mapOf(
+            RuleName(ExtendToolkitViewModelRule.RULE_NAME) to ::ExtendToolkitViewModelRule,
             RuleName(RethrowCancellationRequiredRule.RULE_NAME) to ::RethrowCancellationRequiredRule,
         ),
     )
