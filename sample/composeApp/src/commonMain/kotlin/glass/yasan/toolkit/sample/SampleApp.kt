@@ -5,6 +5,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.rememberCoroutineScope
+import androidx.navigation.NavHostController
 import androidx.navigation.compose.rememberNavController
 import glass.yasan.kepko.foundation.annotation.ExperimentalKepkoApi
 import glass.yasan.kepko.foundation.system.SystemBarColorsEffect
@@ -23,7 +24,9 @@ import org.koin.compose.koinInject
 import org.koin.compose.viewmodel.koinViewModel
 
 @Composable
-fun SampleApp() {
+fun SampleApp(
+    navController: NavHostController = rememberNavController(),
+) {
     val viewModel: SampleViewModel = koinViewModel()
     val viewState: State by viewModel.viewState.collectAsState()
     val sendViewEvent: (Event) -> Unit = rememberSendViewEvent(viewModel)
@@ -32,6 +35,7 @@ fun SampleApp() {
     val scope: CoroutineScope = rememberCoroutineScope()
 
     SampleApp(
+        navController = navController,
         viewState = viewState,
         sendViewEvent = sendViewEvent,
     )
@@ -46,11 +50,10 @@ fun SampleApp() {
 @OptIn(ExperimentalMaterial3Api::class, ExperimentalKepkoApi::class)
 @Composable
 private fun SampleApp(
+    navController: NavHostController,
     viewState: State,
     sendViewEvent: (Event) -> Unit,
 ) {
-    val navController = rememberNavController()
-
     PersistentKepkoTheme {
         SystemBarColorsEffect(
             statusBarBackgroundColor = KepkoTheme.colors.foreground,
