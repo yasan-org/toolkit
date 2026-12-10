@@ -74,4 +74,108 @@ class ExtendToolkitViewModelRuleTest {
         // then
         assertEquals(NO_FINDINGS, findings.size)
     }
+
+    @Test
+    fun givenSubclassOfIntermediateViewModel_whenLinting_thenReportsNoFindings() {
+        // given
+        val subject = ExtendToolkitViewModelRule(config = Config.empty)
+        val code = """
+            abstract class BaseScreenViewModel<S, E, A> : ToolkitViewModel<S, E, A>()
+
+            class SampleViewModel : BaseScreenViewModel<State, Event, Action>() {
+                override fun onEvent(event: Event) = Unit
+            }
+        """.trimIndent()
+
+        // when
+        val findings = subject.lint(code)
+
+        // then
+        assertEquals(NO_FINDINGS, findings.size)
+    }
+
+    @Test
+    fun givenIntermediateViewModelOnAndroidViewModel_whenLinting_thenReportsOnlyTheIntermediate() {
+        // given
+        val subject = ExtendToolkitViewModelRule(config = Config.empty)
+        val code = """
+            abstract class BaseScreenViewModel : ViewModel()
+
+            class SampleViewModel : BaseScreenViewModel()
+        """.trimIndent()
+
+        // when
+        val findings = subject.lint(code)
+
+        // then
+        assertEquals(ONE_FINDING, findings.size)
+    }
+
+    @Test
+    fun givenAndroidxAndroidViewModelSubclass_whenLinting_thenReportsViolation() {
+        // given
+        val subject = ExtendToolkitViewModelRule(config = Config.empty)
+        val code = """
+            class SampleViewModel(application: Application) : AndroidViewModel(application)
+        """.trimIndent()
+
+        // when
+        val findings = subject.lint(code)
+
+        // then
+        assertEquals(ONE_FINDING, findings.size)
+    }
+
+    @Test
+    fun givenViewModelInterfaceSupertype_whenLinting_thenReportsViolation() {
+        // given
+        val subject = ExtendToolkitViewModelRule(config = Config.empty)
+        val code = """
+            interface ScreenViewModel
+
+            class SampleViewModel : ScreenViewModel
+        """.trimIndent()
+
+        // when
+        val findings = subject.lint(code)
+
+        // then
+        assertEquals(ONE_FINDING, findings.size)
+    }
+
+    @Test
+    fun givenAliasedToolkitViewModel_whenLinting_thenReportsNoFindings() {
+        // given
+        val subject = ExtendToolkitViewModelRule(config = Config.empty)
+        val code = """
+            import glass.yasan.toolkit.compose.viewmodel.ToolkitViewModel as VM
+
+            class SampleViewModel : VM<State, Event, Action>() {
+                override fun onEvent(event: Event) = Unit
+            }
+        """.trimIndent()
+
+        // when
+        val findings = subject.lint(code)
+
+        // then
+        assertEquals(NO_FINDINGS, findings.size)
+    }
+
+    @Test
+    fun givenAliasedAndroidxViewModel_whenLinting_thenReportsViolation() {
+        // given
+        val subject = ExtendToolkitViewModelRule(config = Config.empty)
+        val code = """
+            import androidx.lifecycle.ViewModel as VM
+
+            class SampleViewModel : VM()
+        """.trimIndent()
+
+        // when
+        val findings = subject.lint(code)
+
+        // then
+        assertEquals(ONE_FINDING, findings.size)
+    }
 }
