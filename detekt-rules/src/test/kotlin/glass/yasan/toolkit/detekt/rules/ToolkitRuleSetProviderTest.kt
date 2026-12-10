@@ -26,7 +26,13 @@ class ToolkitRuleSetProviderTest {
 
         // then
         assertEquals(ToolkitRuleSetProvider.RULE_SET_ID, ruleSet.id.value)
-        assertEquals(setOf(RuleName(RethrowCancellationRequiredRule.RULE_NAME)), ruleSet.rules.keys)
+        assertEquals(
+            setOf(
+                RuleName(ExtendToolkitViewModelRule.RULE_NAME),
+                RuleName(RethrowCancellationRequiredRule.RULE_NAME),
+            ),
+            ruleSet.rules.keys,
+        )
     }
 
     @Test
@@ -38,6 +44,8 @@ class ToolkitRuleSetProviderTest {
         assertEquals(
             """
             ${ToolkitRuleSetProvider.RULE_SET_ID}:
+              ${ExtendToolkitViewModelRule.RULE_NAME}:
+                active: true
               ${RethrowCancellationRequiredRule.RULE_NAME}:
                 active: true
             """.trimIndent(),

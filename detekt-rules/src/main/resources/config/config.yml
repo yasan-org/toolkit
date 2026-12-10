@@ -1,3 +1,5 @@
 toolkit:
+  ExtendToolkitViewModel:
+    active: true
   RethrowCancellationRequired:
     active: true
