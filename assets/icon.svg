@@ -1,11 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
 <svg width="100%" height="100%" viewBox="0 0 512 512" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
-    <g transform="matrix(10.6272,0,0,10.6272,147.603,345.268)">
-        <text x="0px" y="0px" style="font-family:'RubikMonoOne-Regular', 'Rubik Mono One';font-size:24px;">T</text>
-    </g>
     <path d="M512,256C512,397.29 397.29,512 256,512C114.71,512 0,397.29 0,256C0,114.71 114.71,0 256,0C397.29,0 512,114.71 512,256Z" style="fill:rgb(127,82,255);"/>
     <g transform="matrix(10.6272,0,0,10.6272,147.603,345.268)">
-        <text x="0px" y="0px" style="font-family:'RubikMonoOne-Regular', 'Rubik Mono One';font-size:24px;fill:white;">T</text>
+        <path d="M1.92,-16.8L18.48,-16.8Q18.744,-16.8 18.936,-16.608Q19.128,-16.416 19.128,-16.152L19.128,-12.288Q19.128,-12.024 18.936,-11.832Q18.744,-11.64 18.48,-11.64L13.32,-11.64L13.32,-0.648Q13.32,-0.384 13.128,-0.192Q12.936,0 12.672,0L7.728,0Q7.464,0 7.272,-0.192Q7.08,-0.384 7.08,-0.648L7.08,-11.64L1.92,-11.64Q1.656,-11.64 1.464,-11.832Q1.272,-12.024 1.272,-12.288L1.272,-16.152Q1.272,-16.416 1.464,-16.608Q1.656,-16.8 1.92,-16.8Z" style="fill:white;"/>
     </g>
 </svg>
