@@ -20,6 +20,7 @@ kotlin {
     }
 
     android {
+        withHostTest {}
         namespace = "glass.yasan.toolkit.sample.shared"
         compileSdk {
             val (major, minor) = libs.versions.sample.android.sdk.compile.get().split('.').map(String::toInt)
@@ -98,7 +99,6 @@ kotlin {
         }
         jvmMain {
             dependencies {
-                implementation(compose.desktop.currentOs)
                 implementation(libs.jetbrains.kotlinx.coroutines.swing)
             }
         }
