@@ -19,6 +19,7 @@ kotlin {
     }
 
     android {
+        withHostTest {}
         namespace = "glass.yasan.toolkit.$artifactId"
         compileSdk {
             val (major, minor) = libs.versions.android.sdk.compile.get().split('.').map(String::toInt)

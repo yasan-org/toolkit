@@ -1,3 +1,4 @@
+import com.vanniktech.maven.publish.DeploymentValidation
 import dev.detekt.gradle.Detekt
 import org.gradle.plugins.signing.Sign
 import org.jetbrains.kotlin.gradle.tasks.KotlinCompilationTask
@@ -24,7 +25,7 @@ dependencies {
     dokka(project(":koin"))
 
     subprojects.forEach { subproject ->
-        kover(subproject)
+        kover(project(subproject.path))
     }
 
     detektPlugins(project(":detekt-rules"))
@@ -97,7 +98,7 @@ fun Project.configurePublishing() {
     configure<com.vanniktech.maven.publish.MavenPublishBaseExtension> {
         publishToMavenCentral(
             automaticRelease = true,
-            validateDeployment = false,
+            validateDeployment = DeploymentValidation.NONE,
         )
 
         signAllPublications()
