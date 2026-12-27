@@ -17,6 +17,10 @@ on:
 permissions:
   contents: read
 
+env:
+  ORG_GRADLE_PROJECT_githubUsername: ${{ vars.GH_PACKAGES_USERNAME }}
+  ORG_GRADLE_PROJECT_githubToken: ${{ secrets.GH_PACKAGES_TOKEN }}
+
 jobs:
   # ProGuard can break the optimized sample in ways that only show on the screen that needs the broken class.
   smoke-test:
