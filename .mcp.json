@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "hot-reload-toolkit": {
+    "toolkit-sample-desktop-hot-reload": {
       "command": "./gradlew",
       "args": ["--no-daemon", "--quiet", "--console=plain", ":sample:composeApp:hotMcpServerJvm"]
     }
