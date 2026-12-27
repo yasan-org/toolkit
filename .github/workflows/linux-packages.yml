@@ -14,6 +14,10 @@ on:
 permissions:
   contents: read
 
+env:
+  ORG_GRADLE_PROJECT_githubUsername: ${{ vars.GH_PACKAGES_USERNAME }}
+  ORG_GRADLE_PROJECT_githubToken: ${{ secrets.GH_PACKAGES_TOKEN }}
+
 jobs:
   package:
     name: Package (${{ matrix.arch }})
