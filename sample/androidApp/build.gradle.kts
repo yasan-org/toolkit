@@ -2,6 +2,7 @@ plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.jetbrains.compose)
     alias(libs.plugins.jetbrains.kotlin.compose)
+    alias(libs.plugins.kontain)
 }
 
 android {
@@ -53,4 +54,8 @@ dependencies {
     implementation(libs.koin.android)
 
     debugImplementation(libs.jetbrains.compose.ui.tooling)
+}
+
+kontain {
+    packages.add("glass.yasan.toolkit.sample")
 }
