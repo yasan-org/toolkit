@@ -19,6 +19,7 @@ jetbrains-kotlinx-serialization = "1.13.0"
 junit = "4.13.2"
 jvm-target-library = "11"
 koin = "4.2.2"
+kontain = "0.2.1"
 ktor = "3.6.2"
 sample-android-sdk-compile = "37.2"
 sample-android-sdk-min = "24"
@@ -71,4 +72,5 @@ jetbrains-kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "jetbrai
 jetbrains-kotlin-multiplatform = { id = "org.jetbrains.kotlin.multiplatform", version.ref = "jetbrains-kotlin" }
 jetbrains-kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "jetbrains-kotlin" }
 jetbrains-kotlinx-kover = { id = "org.jetbrains.kotlinx.kover", version.ref = "jetbrains-kotlinx-kover" }
+kontain = { id = "glass.yasan.kontain", version.ref = "kontain" }
 vanniktech-maven-publish = { id = "com.vanniktech.maven.publish", version.ref = "vanniktech-maven-publish" }
