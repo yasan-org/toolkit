@@ -11,6 +11,9 @@ on:
       - '**/*.kts'
       - '**/*.pro'
       - 'gradle/**'
+      - 'gradle.properties'
+      - 'gradlew'
+      - 'gradlew.bat'
       - '.github/workflows/release-smoke-test.yml'
   schedule:
     - cron: "37 4 * * 1"

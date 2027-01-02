@@ -8,6 +8,9 @@ on:
       - '**/*.kt'
       - '**/*.kts'
       - 'gradle/**'
+      - 'gradle.properties'
+      - 'gradlew'
+      - 'gradlew.bat'
       - '.github/workflows/wasm.yml'
   push:
     branches:
@@ -16,6 +19,9 @@ on:
       - '**/*.kt'
       - '**/*.kts'
       - 'gradle/**'
+      - 'gradle.properties'
+      - 'gradlew'
+      - 'gradlew.bat'
       - '.github/workflows/wasm.yml'
 
 concurrency:

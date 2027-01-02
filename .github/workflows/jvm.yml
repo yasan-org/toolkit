@@ -7,7 +7,11 @@ on:
     paths:
       - '**/*.kt'
       - '**/*.kts'
+      - 'detekt-rules-*/src/main/resources/**'
       - 'gradle/**'
+      - 'gradle.properties'
+      - 'gradlew'
+      - 'gradlew.bat'
       - '.github/workflows/jvm.yml'
   push:
     branches:
@@ -15,7 +19,11 @@ on:
     paths:
       - '**/*.kt'
       - '**/*.kts'
+      - 'detekt-rules-*/src/main/resources/**'
       - 'gradle/**'
+      - 'gradle.properties'
+      - 'gradlew'
+      - 'gradlew.bat'
       - '.github/workflows/jvm.yml'
 
 concurrency:

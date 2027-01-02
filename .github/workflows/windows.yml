@@ -7,7 +7,12 @@ on:
     paths:
       - '**/*.kt'
       - '**/*.kts'
+      - 'sample/composeApp/proguard-desktop.pro'
+      - 'sample/composeApp/src/jvmMain/resources/app_icon.ico'
       - 'gradle/**'
+      - 'gradle.properties'
+      - 'gradlew'
+      - 'gradlew.bat'
       - '.github/workflows/windows.yml'
   push:
     branches:
@@ -15,7 +20,12 @@ on:
     paths:
       - '**/*.kt'
       - '**/*.kts'
+      - 'sample/composeApp/proguard-desktop.pro'
+      - 'sample/composeApp/src/jvmMain/resources/app_icon.ico'
       - 'gradle/**'
+      - 'gradle.properties'
+      - 'gradlew'
+      - 'gradlew.bat'
       - '.github/workflows/windows.yml'
 
 concurrency:

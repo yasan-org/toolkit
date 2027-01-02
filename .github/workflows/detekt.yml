@@ -9,6 +9,9 @@ on:
       - '**/*.kts'
       - 'config/detekt/**'
       - 'gradle/**'
+      - 'gradle.properties'
+      - 'gradlew'
+      - 'gradlew.bat'
       - '.github/workflows/detekt.yml'
   push:
     branches:
@@ -18,6 +21,9 @@ on:
       - '**/*.kts'
       - 'config/detekt/**'
       - 'gradle/**'
+      - 'gradle.properties'
+      - 'gradlew'
+      - 'gradlew.bat'
       - '.github/workflows/detekt.yml'
 
 concurrency:

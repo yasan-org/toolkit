@@ -9,6 +9,10 @@ on:
     paths:
       - '**/*.kt'
       - '**/*.kts'
+      - 'gradle/**'
+      - 'gradle.properties'
+      - 'gradlew'
+      - 'gradlew.bat'
       - '.github/workflows/ios.yml'
 
 permissions:
