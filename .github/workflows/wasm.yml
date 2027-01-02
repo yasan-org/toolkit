@@ -4,13 +4,29 @@ on:
   workflow_call:
   workflow_dispatch:
   pull_request:
+    paths:
+      - '**/*.kt'
+      - '**/*.kts'
+      - 'gradle/**'
+      - 'gradle.properties'
+      - 'gradlew'
+      - 'gradlew.bat'
+      - '.github/workflows/wasm.yml'
   push:
     branches:
       - main
     paths:
       - '**/*.kt'
       - '**/*.kts'
+      - 'gradle/**'
+      - 'gradle.properties'
+      - 'gradlew'
+      - 'gradlew.bat'
       - '.github/workflows/wasm.yml'
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 permissions:
   contents: read
@@ -42,6 +58,7 @@ jobs:
         run: ./gradlew wasmJsJar
 
       - name: Upload Artifacts
+        if: github.event_name != 'pull_request'
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: artifacts
