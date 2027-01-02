@@ -55,6 +55,7 @@ kotlin {
         commonMain {
             dependencies {
                 api(project(":core"))
+                api(project(":tracking"))
 
                 implementation(libs.jetbrains.kotlinx.coroutines.core)
             }

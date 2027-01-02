@@ -2,8 +2,8 @@ package glass.yasan.toolkit.url
 
 import glass.yasan.toolkit.url.Window
 import glass.yasan.toolkit.core.annotation.InternalToolkitApi
-import glass.yasan.toolkit.core.app.ToolkitApp
-import glass.yasan.toolkit.core.tracking.withUtmSourceParameter
+import glass.yasan.toolkit.tracking.ToolkitApp
+import glass.yasan.toolkit.tracking.withUtmSourceParameter
 import glass.yasan.toolkit.url.UrlLaunchResult.Failure.Error
 import glass.yasan.toolkit.url.UrlLaunchResult.Failure.InvalidUrl
 import glass.yasan.toolkit.url.UrlLaunchResult.Failure.Unsupported

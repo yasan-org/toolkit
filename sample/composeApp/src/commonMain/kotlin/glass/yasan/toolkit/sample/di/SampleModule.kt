@@ -1,6 +1,6 @@
 package glass.yasan.toolkit.sample.di
 
-import glass.yasan.toolkit.core.app.ToolkitApp
+import glass.yasan.toolkit.tracking.ToolkitApp
 import glass.yasan.toolkit.sample.SampleViewModel
 import glass.yasan.toolkit.url.koin.toolkitUrlModule
 import org.koin.core.module.dsl.viewModelOf

@@ -1,4 +1,4 @@
-package glass.yasan.toolkit.core.app
+package glass.yasan.toolkit.tracking
 
 public data class ToolkitApp(
     public val id: String,

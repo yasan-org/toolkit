@@ -1,6 +1,6 @@
 package glass.yasan.toolkit.url.koin
 
-import glass.yasan.toolkit.core.app.ToolkitApp
+import glass.yasan.toolkit.tracking.ToolkitApp
 import glass.yasan.toolkit.url.UrlLauncher
 import org.junit.Test
 import org.koin.core.annotation.KoinExperimentalAPI

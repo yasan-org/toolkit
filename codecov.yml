@@ -32,6 +32,10 @@ component_management:
       name: ":sample:composeApp"
       paths:
         - "sample/composeApp/src/**"
+    - component_id: tracking
+      name: ":tracking"
+      paths:
+        - "tracking/src/**"
     - component_id: url
       name: ":url"
       paths:

@@ -75,6 +75,7 @@ kotlin {
             dependencies {
                 implementation(project(":compose"))
                 implementation(project(":core-koin"))
+                implementation(project(":tracking"))
                 implementation(project(":url"))
                 implementation(project(":url-koin"))
 

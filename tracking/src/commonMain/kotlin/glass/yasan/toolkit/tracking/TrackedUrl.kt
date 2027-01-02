@@ -1,7 +1,6 @@
-package glass.yasan.toolkit.core.tracking
+package glass.yasan.toolkit.tracking
 
 import glass.yasan.toolkit.core.annotation.InternalToolkitApi
-import glass.yasan.toolkit.core.app.ToolkitApp
 
 /**
  * [url] with this app's `utm_source` if it is a web link, for links shown rather than opened, such as a QR code.
