@@ -65,7 +65,7 @@ detekt {
 
 allprojects {
     group = "glass.yasan.toolkit"
-    version = "1.7.27"
+    version = "2.0.0"
 }
 
 fun Project.configureDetekt() {
