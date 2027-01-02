@@ -61,6 +61,7 @@ kotlin {
         commonMain {
             dependencies {
                 api(project(":core"))
+                implementation(project(":core-koin"))
 
                 implementation(libs.jetbrains.kotlinx.coroutines.core)
                 implementation(libs.androidx.lifecycle.runtime.compose)

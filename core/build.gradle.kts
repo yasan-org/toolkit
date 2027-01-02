@@ -55,8 +55,8 @@ kotlin {
     sourceSets {
         commonMain {
             dependencies {
-                implementation(libs.jetbrains.kotlinx.coroutines.core)
-                implementation(libs.ktor.http)
+                api(libs.jetbrains.kotlinx.coroutines.core)
+                api(libs.ktor.http)
             }
         }
         commonTest {
@@ -72,10 +72,6 @@ kotlin {
         }
         androidMain {
             dependsOn(nonWebMain)
-            dependencies {
-                implementation(libs.jetbrains.kotlinx.coroutines.android)
-                implementation(libs.androidx.browser)
-            }
         }
         iosMain {
             dependsOn(nonWebMain)

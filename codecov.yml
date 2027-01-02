@@ -16,15 +16,27 @@ component_management:
       name: ":core"
       paths:
         - "core/src/**"
-    - component_id: detekt-rules
-      name: ":detekt-rules"
+    - component_id: core-koin
+      name: ":core-koin"
       paths:
-        - "detekt-rules/src/**"
-    - component_id: koin
-      name: ":koin"
+        - "core-koin/src/**"
+    - component_id: detekt-rules-compose
+      name: ":detekt-rules-compose"
       paths:
-        - "koin/src/**"
+        - "detekt-rules-compose/src/**"
+    - component_id: detekt-rules-core
+      name: ":detekt-rules-core"
+      paths:
+        - "detekt-rules-core/src/**"
     - component_id: sample-compose
       name: ":sample:composeApp"
       paths:
         - "sample/composeApp/src/**"
+    - component_id: url
+      name: ":url"
+      paths:
+        - "url/src/**"
+    - component_id: url-koin
+      name: ":url-koin"
+      paths:
+        - "url-koin/src/**"

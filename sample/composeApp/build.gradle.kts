@@ -74,7 +74,9 @@ kotlin {
         commonMain {
             dependencies {
                 implementation(project(":compose"))
-                implementation(project(":koin"))
+                implementation(project(":core-koin"))
+                implementation(project(":url"))
+                implementation(project(":url-koin"))
 
                 implementation(libs.jetbrains.compose.components.resources)
                 implementation(libs.jetbrains.compose.foundation)
