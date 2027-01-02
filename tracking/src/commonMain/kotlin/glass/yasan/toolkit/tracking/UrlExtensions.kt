@@ -1,7 +1,6 @@
-package glass.yasan.toolkit.core.tracking
+package glass.yasan.toolkit.tracking
 
 import glass.yasan.toolkit.core.annotation.InternalToolkitApi
-import glass.yasan.toolkit.core.app.ToolkitApp
 import io.ktor.http.URLBuilder
 import io.ktor.http.URLProtocol
 import io.ktor.http.Url

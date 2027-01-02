@@ -46,6 +46,7 @@ include(":core")
 include(":core-koin")
 include(":detekt-rules-compose")
 include(":detekt-rules-core")
+include(":tracking")
 include(":url")
 include(":url-koin")
 if (gradle.parent == null) {

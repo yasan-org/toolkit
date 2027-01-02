@@ -23,6 +23,7 @@ dependencies {
     dokka(project(":compose"))
     dokka(project(":core"))
     dokka(project(":core-koin"))
+    dokka(project(":tracking"))
     dokka(project(":url"))
     dokka(project(":url-koin"))
 

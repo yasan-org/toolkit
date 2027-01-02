@@ -56,7 +56,6 @@ kotlin {
         commonMain {
             dependencies {
                 api(libs.jetbrains.kotlinx.coroutines.core)
-                api(libs.ktor.http)
             }
         }
         commonTest {

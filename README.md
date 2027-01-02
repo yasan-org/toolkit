@@ -22,6 +22,12 @@ Personal development toolkit.
 implementation("glass.yasan.toolkit:core:<version>")
 ```
 
+##### [Tracking](https://github.com/yasan-org/toolkit/tree/main/tracking)
+
+```kotlin
+implementation("glass.yasan.toolkit:tracking:<version>")
+```
+
 ##### [URL](https://github.com/yasan-org/toolkit/tree/main/url)
 
 ```kotlin
