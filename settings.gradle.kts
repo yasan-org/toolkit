@@ -43,8 +43,11 @@ dependencyResolutionManagement {
 rootProject.name = "toolkit"
 include(":compose")
 include(":core")
-include(":detekt-rules")
-include(":koin")
+include(":core-koin")
+include(":detekt-rules-compose")
+include(":detekt-rules-core")
+include(":url")
+include(":url-koin")
 if (gradle.parent == null) {
     include(":sample")
     include(":sample:androidApp")

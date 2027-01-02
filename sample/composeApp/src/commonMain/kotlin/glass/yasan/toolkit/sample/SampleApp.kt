@@ -13,7 +13,7 @@ import glass.yasan.kepko.foundation.theme.KepkoTheme
 import glass.yasan.kepko.persistence.PersistentKepkoTheme
 import glass.yasan.toolkit.compose.viewmodel.ViewActionEffect
 import glass.yasan.toolkit.compose.viewmodel.rememberSendViewEvent
-import glass.yasan.toolkit.core.url.UrlLauncher
+import glass.yasan.toolkit.url.UrlLauncher
 import glass.yasan.toolkit.sample.SampleViewModel.Action
 import glass.yasan.toolkit.sample.SampleViewModel.Event
 import glass.yasan.toolkit.sample.SampleViewModel.State

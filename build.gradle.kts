@@ -22,13 +22,16 @@ val kepkoDetektRules = libs.glass.yasan.kepko.detekt.rules
 dependencies {
     dokka(project(":compose"))
     dokka(project(":core"))
-    dokka(project(":koin"))
+    dokka(project(":core-koin"))
+    dokka(project(":url"))
+    dokka(project(":url-koin"))
 
     subprojects.forEach { subproject ->
         kover(project(subproject.path))
     }
 
-    detektPlugins(project(":detekt-rules"))
+    detektPlugins(project(":detekt-rules-core"))
+    detektPlugins(project(":detekt-rules-compose"))
     detektPlugins(kepkoDetektRules)
 }
 
@@ -88,7 +91,8 @@ fun Project.configureDetekt() {
     }
     // After editing a rule, run `./gradlew --stop`: the daemon keeps the old rule set loaded.
     dependencies {
-        "detektPlugins"(project(":detekt-rules"))
+        "detektPlugins"(project(":detekt-rules-core"))
+        "detektPlugins"(project(":detekt-rules-compose"))
         "detektPlugins"(kepkoDetektRules)
     }
 }

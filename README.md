@@ -22,28 +22,40 @@ Personal development toolkit.
 implementation("glass.yasan.toolkit:core:<version>")
 ```
 
+##### [URL](https://github.com/yasan-org/toolkit/tree/main/url)
+
+```kotlin
+implementation("glass.yasan.toolkit:url:<version>")
+```
+
 ##### [Compose](https://github.com/yasan-org/toolkit/tree/main/compose)
 
 ```kotlin
 implementation("glass.yasan.toolkit:compose:<version>")
 ```
 
-##### [About](https://github.com/yasan-org/toolkit/tree/main/about)
+##### [Core Koin](https://github.com/yasan-org/toolkit/tree/main/core-koin)
 
 ```kotlin
-implementation("glass.yasan.toolkit:about:<version>")
+implementation("glass.yasan.toolkit:core-koin:<version>")
 ```
 
-##### [Koin](https://github.com/yasan-org/toolkit/tree/main/koin)
+##### [URL Koin](https://github.com/yasan-org/toolkit/tree/main/url-koin)
 
 ```kotlin
-implementation("glass.yasan.toolkit:koin:<version>")
+implementation("glass.yasan.toolkit:url-koin:<version>")
 ```
 
 ### Detekt
 
-##### [Detekt Rules](https://github.com/yasan-org/toolkit/tree/main/detekt-rules)
+##### [Detekt Rules Core](https://github.com/yasan-org/toolkit/tree/main/detekt-rules-core)
 
 ```kotlin
-detektPlugins("glass.yasan.toolkit:detekt-rules:<version>")
+detektPlugins("glass.yasan.toolkit:detekt-rules-core:<version>")
+```
+
+##### [Detekt Rules Compose](https://github.com/yasan-org/toolkit/tree/main/detekt-rules-compose)
+
+```kotlin
+detektPlugins("glass.yasan.toolkit:detekt-rules-compose:<version>")
 ```

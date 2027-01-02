@@ -1,0 +1,3 @@
+toolkit-compose:
+  ExtendToolkitViewModel:
+    active: true
